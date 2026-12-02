@@ -250,8 +250,8 @@
     "semantic_hash": ""
   },
   "internal/doctor/doctor.go": {
-    "mtime": 1786431227.734711,
-    "ast_hash": "cf47c882e8c69a9270e165029fa7c131",
+    "mtime": 1796189507.3327198,
+    "ast_hash": "ae7b73eaa3d9bb914e89202503b08140",
     "semantic_hash": ""
   },
   "internal/doctor/doctor_test.go": {
@@ -460,7 +460,7 @@
     "semantic_hash": ""
   },
   "docs/USAGE.md": {
-    "mtime": 1787862009.6970532,
+    "mtime": 1787862220.897444,
     "ast_hash": "f6331a97e724c1e9e0885fcff4ef4858",
     "semantic_hash": ""
   },
@@ -585,8 +585,8 @@
     "semantic_hash": ""
   },
   "internal/doctor/doctor_checks_test.go": {
-    "mtime": 1781891073.2805195,
-    "ast_hash": "bd0aca50d7c5a89ece8ed6fd77d92893",
+    "mtime": 1796189507.333754,
+    "ast_hash": "f0ac7f510baa9eb0f02ab3f7d6164723",
     "semantic_hash": ""
   },
   "internal/preflight/preflight_helpers_test.go": {
@@ -595,7 +595,7 @@
     "semantic_hash": ""
   },
   "internal/services/shared-services.compose.yml": {
-    "mtime": 1787861352.551748,
+    "mtime": 1787862220.907444,
     "ast_hash": "b7eff09e2c57c569dfaa664c80071c7c",
     "semantic_hash": ""
   },
@@ -765,8 +765,8 @@
     "semantic_hash": ""
   },
   "docs/INDEX.md": {
-    "mtime": 1787802185.7900913,
-    "ast_hash": "ddd5241582bfcbd9155f38b4b1996eeb",
+    "mtime": 1788851712.080036,
+    "ast_hash": "72c8ee2432ae5f7c2e8913ead25589be",
     "semantic_hash": ""
   },
   "docs/diagrams.md": {
@@ -885,7 +885,7 @@
     "semantic_hash": ""
   },
   "internal/services/config.go": {
-    "mtime": 1787861380.2547128,
+    "mtime": 1787862220.9064438,
     "ast_hash": "f1e77def87c19e8aa10a3fe69833668d",
     "semantic_hash": ""
   },
@@ -905,7 +905,7 @@
     "semantic_hash": ""
   },
   "templates/services/embed.go": {
-    "mtime": 1787861341.9743643,
+    "mtime": 1787862220.907444,
     "ast_hash": "2fc091b20b02dc4a2dd309898a05dd75",
     "semantic_hash": ""
   },
@@ -920,7 +920,7 @@
     "semantic_hash": ""
   },
   "internal/services/grafana_test.go": {
-    "mtime": 1787861796.65662,
+    "mtime": 1787862220.907444,
     "ast_hash": "8058ca72177744e67e49fee1e1e1fced",
     "semantic_hash": ""
   },
@@ -955,12 +955,12 @@
     "semantic_hash": ""
   },
   "templates/services/grafana-alerting-rules.yml": {
-    "mtime": 1787861929.4181166,
+    "mtime": 1787862220.907444,
     "ast_hash": "1935d460f88bd3a0f05aba643bd6187a",
     "semantic_hash": ""
   },
   "templates/services/grafana-alerting-slack.yml": {
-    "mtime": 1787861335.0890584,
+    "mtime": 1787862220.907444,
     "ast_hash": "e7b9abcbf9bf670e123cc5947843bd94",
     "semantic_hash": ""
   }

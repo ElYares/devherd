@@ -1,16 +1,16 @@
-# Graph Report - devherd  (2026-08-27)
+# Graph Report - devherd  (2026-12-01)
 
 ## Corpus Check
-- 181 files · ~134,199 words
+- 181 files · ~134,779 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1991 nodes · 4040 edges · 113 communities (103 shown, 10 thin omitted)
-- Extraction: 82% EXTRACTED · 18% INFERRED · 0% AMBIGUOUS · INFERRED: 721 edges (avg confidence: 0.8)
+- 1999 nodes · 4063 edges · 108 communities (98 shown, 10 thin omitted)
+- Extraction: 82% EXTRACTED · 18% INFERRED · 0% AMBIGUOUS · INFERRED: 724 edges (avg confidence: 0.8)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9dbdc891`
+- Built from commit: `5d505bad`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -99,7 +99,6 @@
 - [[_COMMUNITY_Community 93|Community 93]]
 - [[_COMMUNITY_Community 94|Community 94]]
 - [[_COMMUNITY_Community 95|Community 95]]
-- [[_COMMUNITY_Community 96|Community 96]]
 - [[_COMMUNITY_Community 97|Community 97]]
 - [[_COMMUNITY_Community 98|Community 98]]
 - [[_COMMUNITY_Community 99|Community 99]]
@@ -107,11 +106,7 @@
 - [[_COMMUNITY_Community 101|Community 101]]
 - [[_COMMUNITY_Community 102|Community 102]]
 - [[_COMMUNITY_Community 103|Community 103]]
-- [[_COMMUNITY_Community 104|Community 104]]
-- [[_COMMUNITY_Community 107|Community 107]]
-- [[_COMMUNITY_Community 108|Community 108]]
 - [[_COMMUNITY_Community 112|Community 112]]
-- [[_COMMUNITY_Community 113|Community 113]]
 - [[_COMMUNITY_Community 115|Community 115]]
 - [[_COMMUNITY_Community 116|Community 116]]
 - [[_COMMUNITY_Community 119|Community 119]]
@@ -148,51 +143,51 @@
 - **Observe Error Pipeline** — observe_collector, observe_issue_fingerprint, observe_separate_db, observe_docker_correlation, observe_local_alerts [EXTRACTED 1.00]
 - **Infra/Quality Improvement Cluster** — improvements_runner_interface, improvements_slog_logging, improvements_docker_runtime, improvements_not_implemented [INFERRED 0.75]
 
-## Communities (113 total, 10 thin omitted)
+## Communities (108 total, 10 thin omitted)
 
 ### Community 0 - "Preflight & Inspection"
 Cohesion: 0.08
-Nodes (57): Config, Context, Paths, Project, T, T, composeDoc, dockerContainer (+49 more)
+Nodes (58): Config, Context, Paths, Project, T, T, composeDoc, dockerContainer (+50 more)
 
 ### Community 1 - "Compose Runtime & Project Naming"
 Cohesion: 0.17
 Nodes (23): manifestCompose, manifestProxy, manifestTest, Project, Command(), composeArgs(), Down(), DownProject() (+15 more)
 
 ### Community 2 - "Init/Config & Paths"
-Cohesion: 0.07
-Nodes (47): TestCollectorAddrDoesNotWarnWhenTheProbeWasSkipped(), TestCollectorAddrUsesTheSharedServicesNetworkGateway(), TestCollectorAddrWarnsWhenTheProbeCannotReachIt(), TestCollectorAddrWarnsWhenTheSharedNetworkIsMissing(), collectorAddrForService(), collectorAddrFromPlan(), TestMissingDependencyWarningNamesTheFixes(), TestOnlyGrafanaDeclaresADependency() (+39 more)
+Cohesion: 0.05
+Nodes (74): TestCollectorAddrDoesNotWarnWhenTheProbeWasSkipped(), TestCollectorAddrUsesTheSharedServicesNetworkGateway(), TestCollectorAddrWarnsWhenTheProbeCannotReachIt(), TestCollectorAddrWarnsWhenTheSharedNetworkIsMissing(), collectorAddrForService(), collectorAddrFromPlan(), TestMissingDependencyWarningNamesTheFixes(), TestOnlyGrafanaDeclaresADependency() (+66 more)
 
 ### Community 3 - "Doctor Host Checks"
-Cohesion: 0.10
-Nodes (51): Check, dockerEngineInfo, dockerNetworkInfo, checkBinary(), checkDirectory(), checkDockerCompose(), checkDockerDaemon(), checkDockerEngineMode() (+43 more)
+Cohesion: 0.08
+Nodes (59): Check, dockerAddressPool, dockerEngineInfo, dockerNetworkInfo, checkBinary(), checkDirectory(), checkDockerAddressPools(), checkDockerCompose() (+51 more)
 
 ### Community 4 - "CLI Commands & Root"
 Cohesion: 0.07
-Nodes (70): confirm(), ensureComposeOrScaffold(), newScaffoldCmd(), promptDatabase(), Command, T, packageJSON, Plan (+62 more)
+Nodes (69): confirm(), ensureComposeOrScaffold(), newScaffoldCmd(), promptDatabase(), Command, T, packageJSON, Plan (+61 more)
 
 ### Community 5 - "Observe Store & SQLite Models"
 Cohesion: 0.07
 Nodes (39): ContainerEvent, Context, Duration, Store, Time, ContainerLog, Context, DB (+31 more)
 
 ### Community 6 - "Observe HTTP Server & Panel"
-Cohesion: 0.06
-Nodes (48): Server, T, Handler, T, Server, Request, ResponseWriter, Context (+40 more)
+Cohesion: 0.07
+Nodes (39): Handler, T, Server, Request, ResponseWriter, Context, DockerRuntime, Handler (+31 more)
 
 ### Community 7 - "Observe CLI Commands"
-Cohesion: 0.21
-Nodes (30): emptyAsAll(), newObserveAlertAddCmd(), newObserveAlertCmd(), newObserveAlertDeliveriesCmd(), newObserveAlertListCmd(), newObserveAlertRemoveCmd(), newObserveAttachCmd(), newObserveCleanupCmd() (+22 more)
+Cohesion: 0.22
+Nodes (32): emptyAsAll(), newObserveAlertAddCmd(), newObserveAlertCmd(), newObserveAlertDeliveriesCmd(), newObserveAlertListCmd(), newObserveAlertRemoveCmd(), newObserveAttachCmd(), newObserveCleanupCmd() (+24 more)
 
 ### Community 8 - "External Proxy Connection"
-Cohesion: 0.18
-Nodes (12): Config, Paths, ProjectRecord, T, NewRenderer(), runInteractive(), SelectProjects(), sudoValidate() (+4 more)
+Cohesion: 0.07
+Nodes (38): collectDomains(), newProxyApplyCmd(), newProxyBootstrapCmd(), newProxyCmd(), resolveExternalProjects(), syncManagedDomains(), TestResolveExternalProjectsFailsWhenProjectIsExplicit(), TestResolveExternalProjectsSkipsUnresolvableProjects() (+30 more)
 
 ### Community 9 - "Community 9"
 Cohesion: 0.15
 Nodes (37): projectWithReports(), TestCoverageDiscoversTheReportWithoutFlags(), TestCoverageDiscoveryFeedsTheStructuralAnalysis(), TestCoverageDiscoveryMarksTheManagedReport(), TestCoverageDiscoveryMentionsTheReportItDidNotUse(), TestCoverageDoesNotWarnAboutAFreshReport(), TestCoverageExplicitReportSkipsDiscovery(), TestCoverageWarnsAboutAStaleExplicitReport() (+29 more)
 
 ### Community 10 - "Proxy Apply (Caddy/Hosts)"
-Cohesion: 0.19
-Nodes (24): T, Context, Manager, T, DescribeFileResults(), readFile(), TestEnsureFileForceRestoresAndBacksUp(), TestEnsureFileIsSilentWhenNothingChanged() (+16 more)
+Cohesion: 0.34
+Nodes (14): T, DescribeFileResults(), readFile(), TestEnsureFileForceRestoresAndBacksUp(), TestEnsureFileIsSilentWhenNothingChanged(), TestEnsureFileKeepsTheUserEdit(), TestEnsureFileWritesTheTemplateWhenAbsent(), TestStartAlwaysRegeneratesTheCompose() (+6 more)
 
 ### Community 11 - "Domain & Projects DB"
 Cohesion: 0.09
@@ -259,8 +254,8 @@ Cohesion: 0.67
 Nodes (3): T, TestBuildComposeOverrideObservesSelectedServices(), TestBuildComposeOverrideRejectsMissingService()
 
 ### Community 33 - "observe migrations"
-Cohesion: 0.25
-Nodes (12): Manager, generateToken(), grafanaFiles(), jupyterFiles(), NeedsCollector(), prometheusFiles(), SlackConfigured(), FileResult (+4 more)
+Cohesion: 0.12
+Nodes (19): Config, defaultExternalProxyDir(), NewStore(), DNSConfig, ObservabilityConfig, Paths, defaultDataRootForOS(), defaultStateRootForOS() (+11 more)
 
 ### Community 37 - "db migrations"
 Cohesion: 0.12
@@ -303,7 +298,7 @@ Cohesion: 0.12
 Nodes (14): Comandos nuevos o ajustados, Contrato portable actual, devherd-v1-app, Evidencia, Fases cerradas en esta rama, Objetivo, Pendiente, Alcance (+6 more)
 
 ### Community 54 - "Community 54"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (14): 1. Logging estructurado con `slog`, 2. Comando `devherd logs [path]`, 3. Manejo de errores en el colector `observe`, Cómo funciona, Cómo funciona, Cómo ver los logs de diagnóstico, Ejemplos, Ejemplos (+6 more)
 
 ### Community 55 - "Community 55"
@@ -323,11 +318,11 @@ Cohesion: 0.20
 Nodes (10): Archivos generados, Bases de datos y Redis, Detección fina, Flags, Laravel (soporte completo), Oferta automática desde `up`, Scaffolding de Docker para repos sin contenedores, Sin colisiones con tus proyectos levantados (+2 more)
 
 ### Community 59 - "Community 59"
-Cohesion: 0.35
-Nodes (12): demoRunner(), TestObserveAddrPlanNetworkNamesListsEveryNetwork(), TestPlanObserveAddrsBindsEveryResolvedNetwork(), TestPlanObserveAddrsExplainsProjectWithoutContainers(), TestPlanObserveAddrsFallsBackToProjectNetworkWhenIsolated(), TestPlanObserveAddrsPrefersStableNetworkOverCoverage(), TestPlanObserveAddrsReportsWhenNoNetworkResolves(), TestPlanObserveAddrsRespectsExplicitAddr() (+4 more)
+Cohesion: 0.17
+Nodes (18): demoRunner(), TestObserveAddrPlanNetworkNamesListsEveryNetwork(), TestPlanObserveAddrsBindsEveryResolvedNetwork(), TestPlanObserveAddrsExplainsProjectWithoutContainers(), TestPlanObserveAddrsFallsBackToProjectNetworkWhenIsolated(), TestPlanObserveAddrsPrefersStableNetworkOverCoverage(), TestPlanObserveAddrsReportsWhenNoNetworkResolves(), TestPlanObserveAddrsRespectsExplicitAddr() (+10 more)
 
 ### Community 60 - "Community 60"
-Cohesion: 0.25
+Cohesion: 0.22
 Nodes (8): 1. Crear el proyecto, 2. Levantarlo con DevHerd, 3. Abrir Vikunja, 4. Tumbarlo cuando no lo necesites, 5. Reanudarlo, 6. Comandos rapidos, 7. Nota sobre datos, Vikunja con DevHerd
 
 ### Community 62 - "Community 62"
@@ -395,12 +390,12 @@ Cohesion: 0.67
 Nodes (3): 4.6 `devherd proxy`, `devherd proxy apply [project]`, `devherd proxy bootstrap`
 
 ### Community 82 - "Community 82"
-Cohesion: 0.23
-Nodes (15): collectDomains(), newProxyApplyCmd(), newProxyBootstrapCmd(), newProxyCmd(), resolveExternalProjects(), syncManagedDomains(), TestResolveExternalProjectsFailsWhenProjectIsExplicit(), TestResolveExternalProjectsSkipsUnresolvableProjects() (+7 more)
+Cohesion: 0.33
+Nodes (10): Context, Manager, T, fakeRunner, newTestManager(), TestStartCreatesNetworkWhenInspectFails(), TestStartEnsuresNetworkAndComposesUp(), TestStartRejectsUnsupportedServiceWithoutDocker() (+2 more)
 
 ### Community 83 - "Community 83"
-Cohesion: 0.08
-Nodes (52): appendObserveOverride(), prepareComposeProject(), resolveExternalProject(), externalProxyConfig(), newComposeProjectDir(), newTestAppContext(), seedProject(), TestAppendObserveOverrideOnlyWhenTheFileExists() (+44 more)
+Cohesion: 0.07
+Nodes (56): appendObserveOverride(), prepareComposeProject(), resolveExternalProject(), externalProxyConfig(), newComposeProjectDir(), newTestAppContext(), seedProject(), TestAppendObserveOverrideOnlyWhenTheFileExists() (+48 more)
 
 ### Community 84 - "Community 84"
 Cohesion: 0.24
@@ -411,16 +406,16 @@ Cohesion: 0.18
 Nodes (22): Builder, MetricsSnapshot, MetricsSnapshot, T, IssueCount, containerSamples(), escapeHelp(), escapeLabelValue() (+14 more)
 
 ### Community 86 - "Community 86"
-Cohesion: 0.19
-Nodes (17): T, DefaultWorkspace(), TestContainerNameMatchesTheCompose(), TestDefaultWorkspacePrefersTheDevelopTree(), TestEnvValueSkipsComments(), TestJupyterAccessURLCarriesTheToken(), TestJupyterAlwaysCarriesARandomToken(), TestJupyterEnvCarriesWorkspaceAndToken() (+9 more)
+Cohesion: 0.56
+Nodes (8): Server, T, freeLoopbackPort(), newTestServer(), TestListenAndServeOnFailsWhenThePrimaryAddressIsTaken(), TestListenAndServeOnServesEveryAddress(), TestListenAndServeOnToleratesAnUnavailableExtraAddress(), waitForHealth()
 
 ### Community 87 - "Community 87"
 Cohesion: 0.30
 Nodes (14): T, EnsureReporter(), SupportedReporterStacks(), TestEnsureReporterKeepsExistingFile(), TestEnsureReporterOverwritesWithForce(), TestEnsureReporterRejectsUnsupportedStack(), TestEnsureReporterRequiresRoot(), TestEnsureReporterWritesTheLaravelFile() (+6 more)
 
 ### Community 88 - "Community 88"
-Cohesion: 0.09
-Nodes (32): newObserveFirewallCmd(), Command, Context, NetworkInfo, T, Context, NetworkInfo, Runner (+24 more)
+Cohesion: 0.10
+Nodes (30): Context, NetworkInfo, T, Context, NetworkInfo, Runner, T, ApplyFirewallRules() (+22 more)
 
 ### Community 89 - "Community 89"
 Cohesion: 0.33
@@ -431,28 +426,24 @@ Cohesion: 0.23
 Nodes (12): ContainerLog, Context, DockerRuntime, Event, ObservedContainer, Store, Time, bestContainerMatch() (+4 more)
 
 ### Community 92 - "Community 92"
-Cohesion: 0.23
-Nodes (11): buildManagedBlock(), mergeManagedBlock(), runInteractive(), SyncHosts(), TestMergeManagedBlock(), validateDomains(), TestValidateDomainsAcceptsValid(), TestValidateDomainsNormalizesAndDedupes() (+3 more)
+Cohesion: 0.50
+Nodes (4): resolveObserveTarget(), observeTarget, appContext, Project
 
 ### Community 93 - "Community 93"
 Cohesion: 0.12
 Nodes (11): newDownCmd(), newListCmd(), Execute(), newRootCmd(), newStopCmd(), main(), Command, Command (+3 more)
 
 ### Community 94 - "Community 94"
-Cohesion: 0.26
-Nodes (13): applyInitOverrides(), newInitCmd(), externalSettingsConfig, Command, Config, Config, BootstrapExternalProxy(), bootstrapExternalProxySettings() (+5 more)
+Cohesion: 0.44
+Nodes (9): externalSettingsConfig, Config, BootstrapExternalProxy(), bootstrapExternalProxySettings(), BootstrapExternalProxyWithOptions(), ensureManagedFile(), renderEmbeddedTemplate(), BootstrapOptions (+1 more)
 
 ### Community 95 - "Community 95"
-Cohesion: 0.06
-Nodes (71): Duration, Store, T, Time, T, DB, Store, T (+63 more)
-
-### Community 96 - "Community 96"
-Cohesion: 0.24
-Nodes (17): T, ManagedFile, ServiceFiles(), hasPath(), TestCollectorDownRuleTreatsNoDataAsHealthy(), TestComposeMountsAlertingAndPassesTheWebhook(), TestGrafanaAlertRulesQueryTheRealMetrics(), TestGrafanaDashboardQueriesTheObserveMetrics() (+9 more)
+Cohesion: 0.09
+Nodes (46): Duration, Store, T, Time, DB, Store, T, Time (+38 more)
 
 ### Community 97 - "Community 97"
-Cohesion: 0.28
-Nodes (13): T, T, TestBootstrapExternalProxyCreatesAndReusesFiles(), TestBootstrapExternalProxyWithForceUpdatesManagedFilesButPreservesEnv(), TestBuildExternalProjectUsesManifestProxy(), TestBuildExternalProjectUsesVueFlaskFallback(), TestEnsureComposeOverrideWritesAliases(), TestStripManagedDomainsReplacesSelectedSites() (+5 more)
+Cohesion: 0.20
+Nodes (16): T, T, T, TestBootstrapExternalProxyCreatesAndReusesFiles(), TestBootstrapExternalProxyWithForceUpdatesManagedFilesButPreservesEnv(), TestBuildExternalProjectUsesManifestProxy(), TestBuildExternalProjectUsesVueFlaskFallback(), TestEnsureComposeOverrideWritesAliases() (+8 more)
 
 ### Community 98 - "Community 98"
 Cohesion: 0.24
@@ -463,8 +454,8 @@ Cohesion: 0.33
 Nodes (10): T, contains(), TestNeedsCollectorOnlyForPrometheus(), TestPrometheusConfigRequiresTheCollectorAddress(), TestPrometheusConfigTargetsTheCollector(), TestPrometheusImageIsPinned(), TestPrometheusIsPartOfTheCatalog(), TestPrometheusIsPublishedOnLoopbackOnly() (+2 more)
 
 ### Community 100 - "Community 100"
-Cohesion: 0.42
-Nodes (10): Event, T, fingerprintOf(), quote(), TestEmptyFingerprintFallsBackToTheDerivedOne(), TestExplicitFingerprintAcceptsSDKLists(), TestExplicitFingerprintIsScopedByProject(), TestExplicitFingerprintWins() (+2 more)
+Cohesion: 0.11
+Nodes (36): T, Event, T, T, Event, compactJSON(), eventTitle(), exceptionDetails() (+28 more)
 
 ### Community 101 - "Community 101"
 Cohesion: 0.35
@@ -475,40 +466,24 @@ Cohesion: 0.40
 Nodes (6): Committed 21MB Binary Finding, DockerRuntime Dependency Injection, Announced-but-Unimplemented Commands, Architecture & Infra Review, Proposed Runner/Executor Interface, Structured slog Logging Gap
 
 ### Community 103 - "Community 103"
-Cohesion: 0.22
-Nodes (27): Config, Context, Project, ProjectRecord, Alias, aliasName(), ApplyExternalProxy(), BuildExternalProject() (+19 more)
-
-### Community 104 - "Community 104"
-Cohesion: 0.67
-Nodes (3): T, TestBootstrapWritesSharedServicesCompose(), TestValidateServiceRejectsUnknownService()
-
-### Community 107 - "Community 107"
-Cohesion: 0.29
-Nodes (10): T, managedSiteEnd(), managedSiteStart(), TestRenderExternalSiteWrapsWithMarkers(), TestStripManagedDomainsMigratesLegacyUnmarkedBlock(), TestStripManagedDomainsRemovesMarkedBlockKeepingOthers(), renderExternalSite(), stripBraceDomains() (+2 more)
-
-### Community 108 - "Community 108"
-Cohesion: 0.23
-Nodes (12): Config, Context, T, DefaultTLDForDriver(), PublishSharedService(), SharedServiceDomain(), TestPublishingAServiceKeepsTheProjectRoutes(), TestPublishSharedServiceRejectsIncompleteSites() (+4 more)
+Cohesion: 0.10
+Nodes (50): Config, Context, Project, ProjectRecord, T, Config, Context, T (+42 more)
 
 ### Community 112 - "Community 112"
 Cohesion: 0.31
 Nodes (8): TestFormatGapRangeShowsTheDateWhenTheGapCrossesDays(), TestShortDurationReadsLikeAPerson(), formatGapRange(), reportObserveCoverage(), shortDuration(), T, Duration, Time
 
-### Community 113 - "Community 113"
-Cohesion: 0.29
-Nodes (6): browserCommand(), newOpenCmd(), TestBrowserCommand(), Command, T, URLForDomain()
-
 ### Community 115 - "Community 115"
-Cohesion: 0.20
-Nodes (10): loadAppContext(), appContext, newDoctorCmd(), statusLabel(), Config, Context, DB, Paths (+2 more)
+Cohesion: 0.12
+Nodes (15): loadAppContext(), appContext, newDoctorCmd(), statusLabel(), browserCommand(), newOpenCmd(), TestBrowserCommand(), Config (+7 more)
 
 ### Community 116 - "Community 116"
 Cohesion: 0.52
 Nodes (6): TestDefaultCooldownFollowsTheWindowOnlyForErrorRate(), TestParseObserveCooldownSecondsAcceptsZero(), TestParseObserveCooldownSecondsParsesDurations(), TestParseObserveCooldownSecondsRejectsNegative(), parseObserveCooldownSeconds(), T
 
 ### Community 119 - "Community 119"
-Cohesion: 0.16
-Nodes (13): newObserveDSNCmd(), newObserveStartCmd(), observeDSN(), observeNetworkName(), observeSharedNetwork(), TestObserveDSN(), warnObserveLoopbackDSN(), observeAddrOptions (+5 more)
+Cohesion: 0.50
+Nodes (3): observeDSN(), TestObserveDSN(), T
 
 ## Knowledge Gaps
 - **511 isolated node(s):** `name`, `version`, `minAppVersion`, `description`, `author` (+506 more)
@@ -518,12 +493,12 @@ Nodes (13): newObserveDSNCmd(), newObserveStartCmd(), observeDSN(), observeNetwo
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `DevHerd` connect `Docs: Platform & Observe` to `Embedded Templates & Services`, `Docs: Architecture & Decisions`, `Docs: Proxy Drivers & Manifest`, `Community 61`?**
-  _High betweenness centrality (0.347) - this node is a cross-community bridge._
 - **Why does `DevHerd Observe Module` connect `Embedded Templates & Services` to `Compose Observe Override`, `Docs: Architecture & Decisions`, `Docs: Proxy Drivers & Manifest`, `Docs: Platform & Observe`?**
-  _High betweenness centrality (0.346) - this node is a cross-community bridge._
-- **Why does `String()` connect `Community 87` to `Preflight & Inspection`, `Compose Runtime & Project Naming`, `Doctor Host Checks`, `CLI Commands & Root`, `Observe Store & SQLite Models`, `Observe HTTP Server & Panel`, `Community 9`, `Proxy Apply (Caddy/Hosts)`, `Domain & Projects DB`, `Project Stack Detector`, `Docker CLI Runtime`, `Compose Observe Override`, `Observe DB Manager`, `observe migrations`, `Community 47`, `Community 55`, `Community 71`, `Community 78`, `Community 84`, `Community 88`, `Community 92`, `Community 93`, `Community 94`, `Community 95`, `Community 97`, `Community 99`, `Community 103`, `Community 104`?**
-  _High betweenness centrality (0.329) - this node is a cross-community bridge._
+  _High betweenness centrality (0.338) - this node is a cross-community bridge._
+- **Why does `String()` connect `Community 87` to `Preflight & Inspection`, `Compose Runtime & Project Naming`, `Init/Config & Paths`, `Doctor Host Checks`, `CLI Commands & Root`, `Observe Store & SQLite Models`, `Observe HTTP Server & Panel`, `External Proxy Connection`, `Community 9`, `Proxy Apply (Caddy/Hosts)`, `Domain & Projects DB`, `Project Stack Detector`, `Docker CLI Runtime`, `Compose Observe Override`, `Observe DB Manager`, `Community 47`, `Community 55`, `Community 71`, `Community 78`, `Community 84`, `Community 88`, `Community 93`, `Community 94`, `Community 95`, `Community 97`, `Community 99`, `Community 100`, `Community 103`?**
+  _High betweenness centrality (0.333) - this node is a cross-community bridge._
+- **Why does `DevHerd` connect `Docs: Platform & Observe` to `Embedded Templates & Services`, `Docs: Architecture & Decisions`, `Docs: Proxy Drivers & Manifest`, `Community 61`?**
+  _High betweenness centrality (0.330) - this node is a cross-community bridge._
 - **Are the 54 inferred relationships involving `String()` (e.g. with `warnCoverageReportNotIgnored()` and `writeCoverageFunctions()`) actually correct?**
   _`String()` has 54 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 34 inferred relationships involving `readFile()` (e.g. with `warnCoverageReportNotIgnored()` and `resolveManifestProject()`) actually correct?**

@@ -112,3 +112,51 @@ func requireDocker(t *testing.T) {
 		t.Skip("docker no está en PATH; el check hace LookPath antes del seam")
 	}
 }
+
+func TestEvaluateAddressPools(t *testing.T) {
+	custom := `[{"Base":"10.200.0.0/16","Size":24}]`
+	cases := []struct {
+		name       string
+		pools      string
+		networks   int
+		wantStatus Status
+	}{
+		{"pool propio con holgura", custom, 13, StatusOK},
+		{"pool propio casi lleno", custom, 240, StatusWarn},
+		{"pool propio agotado", custom, 256, StatusFail},
+		{"sin pools, pocas redes", "null", 13, StatusWarn},
+		{"sin pools, agotado", "null", 47, StatusFail},
+		{"salida vacía cuenta como sin pools", "", 5, StatusWarn},
+		{"json inválido", "{", 5, StatusWarn},
+	}
+
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			got := evaluateAddressPools(tc.pools, tc.networks)
+			if got.Status != tc.wantStatus {
+				t.Fatalf("status = %q (%s), want %q", got.Status, got.Message, tc.wantStatus)
+			}
+		})
+	}
+}
+
+func TestPoolCapacity(t *testing.T) {
+	got := poolCapacity([]dockerAddressPool{{Base: "10.200.0.0/16", Size: 24}, {Base: "10.9.0.0/20", Size: 24}})
+	if got != 256+16 {
+		t.Fatalf("poolCapacity = %d, want 272", got)
+	}
+}
+
+func TestCheckDockerAddressPoolsReadsDocker(t *testing.T) {
+	swapRunCmd(t, func(_ context.Context, _ string, args ...string) (string, error) {
+		if args[0] == "info" {
+			return `[{"Base":"10.200.0.0/16","Size":24}]`, nil
+		}
+		return "a\nb\nc", nil
+	})
+
+	got := checkDockerAddressPools(context.Background())
+	if got.Status != StatusOK {
+		t.Fatalf("status = %q (%s), want ok", got.Status, got.Message)
+	}
+}
