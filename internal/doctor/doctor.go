@@ -2,6 +2,7 @@ package doctor
 
 import (
 	"context"
+	"encoding/json"
 	"errors"
 	"fmt"
 	"os"
@@ -62,6 +63,7 @@ func RunWithConfig(ctx context.Context, cfg config.Config) Report {
 		checkDockerDaemon(ctx),
 		checkDockerEngineMode(ctx),
 		checkDockerCompose(ctx),
+		checkDockerAddressPools(ctx),
 	}
 
 	if cfg.Proxy.Driver == "caddy-docker-external" {
@@ -425,6 +427,91 @@ func checkDockerEngineMode(ctx context.Context) Check {
 		Status:  StatusOK,
 		Message: fmt.Sprintf("linux containers via %s", engineLabel),
 	}
+}
+
+// defaultNetworkCapacity es cuántas redes caben con los pools por defecto de
+// Docker (172.17-31/16 y 192.168/16 en /20): unas 47. Con eso se agotan en
+// cuanto hay varios proyectos con compose, y `up` falla con «address pools
+// fully subnetted».
+const defaultNetworkCapacity = 47
+
+type dockerAddressPool struct {
+	Base string
+	Size int
+}
+
+func checkDockerAddressPools(ctx context.Context) Check {
+	const name = "Docker address pools"
+
+	poolsOut, err := runCmd(ctx, "docker", "info", "--format", "{{json .DefaultAddressPools}}")
+	if err != nil {
+		return Check{Name: name, Status: StatusWarn, Message: fmt.Sprintf("could not read address pools: %s", err.Error())}
+	}
+
+	netsOut, err := runCmd(ctx, "docker", "network", "ls", "-q")
+	if err != nil {
+		return Check{Name: name, Status: StatusWarn, Message: fmt.Sprintf("could not count docker networks: %s", err.Error())}
+	}
+
+	return evaluateAddressPools(poolsOut, countLines(netsOut))
+}
+
+func evaluateAddressPools(poolsJSON string, networks int) Check {
+	const name = "Docker address pools"
+
+	var pools []dockerAddressPool
+	if trimmed := strings.TrimSpace(poolsJSON); trimmed != "" && trimmed != "null" {
+		if err := json.Unmarshal([]byte(trimmed), &pools); err != nil {
+			return Check{Name: name, Status: StatusWarn, Message: fmt.Sprintf("unexpected address pools output: %s", err.Error())}
+		}
+	}
+
+	capacity := defaultNetworkCapacity
+	custom := len(pools) > 0
+	if custom {
+		capacity = poolCapacity(pools)
+	}
+
+	free := capacity - networks
+	switch {
+	case free <= 0:
+		return Check{Name: name, Status: StatusFail, Message: fmt.Sprintf("no free subnets (%d networks for ~%d slots); `docker compose up` will fail with \"address pools fully subnetted\". Remove unused networks with `docker network prune` or widen default-address-pools in /etc/docker/daemon.json", networks, capacity)}
+	case !custom:
+		return Check{Name: name, Status: StatusWarn, Message: fmt.Sprintf("default-address-pools is not set: only ~%d networks fit (%d in use). Add {\"base\": \"10.200.0.0/16\", \"size\": 24} to /etc/docker/daemon.json and restart docker", capacity, networks)}
+	case free*10 <= capacity:
+		return Check{Name: name, Status: StatusWarn, Message: fmt.Sprintf("only %d free subnets left (%d of %d in use); prune unused networks or widen default-address-pools", free, networks, capacity)}
+	}
+
+	return Check{Name: name, Status: StatusOK, Message: fmt.Sprintf("%d of %d subnets in use", networks, capacity)}
+}
+
+// poolCapacity suma las subredes que caben en cada pool: 2^(size - prefijo).
+func poolCapacity(pools []dockerAddressPool) int {
+	total := 0
+	for _, pool := range pools {
+		_, bits, found := strings.Cut(pool.Base, "/")
+		if !found {
+			continue
+		}
+
+		prefix, err := strconv.Atoi(bits)
+		if err != nil || pool.Size < prefix || pool.Size-prefix > 20 {
+			continue
+		}
+
+		total += 1 << (pool.Size - prefix)
+	}
+
+	return total
+}
+
+func countLines(text string) int {
+	trimmed := strings.TrimSpace(text)
+	if trimmed == "" {
+		return 0
+	}
+
+	return len(strings.Split(trimmed, "\n"))
 }
 
 func checkTCPPort(ctx context.Context, port int) Check {

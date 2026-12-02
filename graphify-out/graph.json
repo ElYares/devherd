@@ -1618,7 +1618,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "cli_init",
-      "community": 94,
+      "community": 83,
       "norm_label": "init.go"
     },
     {
@@ -1628,7 +1628,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "cli_init_newinitcmd",
-      "community": 94,
+      "community": 83,
       "norm_label": "newinitcmd()"
     },
     {
@@ -1638,7 +1638,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "internal_cli_init_go_command",
-      "community": 94,
+      "community": 83,
       "norm_label": "command"
     },
     {
@@ -1648,7 +1648,7 @@
       "source_location": "L112",
       "_origin": "ast",
       "id": "cli_init_applyinitoverrides",
-      "community": 94,
+      "community": 83,
       "norm_label": "applyinitoverrides()"
     },
     {
@@ -1658,7 +1658,7 @@
       "source_location": "L112",
       "_origin": "ast",
       "id": "internal_cli_init_go_config",
-      "community": 94,
+      "community": 83,
       "norm_label": "config"
     },
     {
@@ -1998,7 +1998,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "cli_observe_newobservestartcmd",
-      "community": 119,
+      "community": 7,
       "norm_label": "newobservestartcmd()"
     },
     {
@@ -2078,7 +2078,7 @@
       "source_location": "L310",
       "_origin": "ast",
       "id": "cli_observe_newobservedsncmd",
-      "community": 119,
+      "community": 7,
       "norm_label": "newobservedsncmd()"
     },
     {
@@ -2278,7 +2278,7 @@
       "source_location": "L1012",
       "_origin": "ast",
       "id": "cli_observetarget",
-      "community": 7,
+      "community": 92,
       "norm_label": "observetarget"
     },
     {
@@ -2288,7 +2288,7 @@
       "source_location": "L1014",
       "_origin": "ast",
       "id": "internal_cli_observe_go_project",
-      "community": 7,
+      "community": 92,
       "norm_label": "project"
     },
     {
@@ -2298,7 +2298,7 @@
       "source_location": "L1017",
       "_origin": "ast",
       "id": "cli_observe_resolveobservetarget",
-      "community": 7,
+      "community": 92,
       "norm_label": "resolveobservetarget()"
     },
     {
@@ -2318,7 +2318,7 @@
       "source_location": "L1017",
       "_origin": "ast",
       "id": "internal_cli_observe_go_appcontext",
-      "community": 7,
+      "community": 92,
       "norm_label": "appcontext"
     },
     {
@@ -2368,7 +2368,7 @@
       "source_location": "L1074",
       "_origin": "ast",
       "id": "cli_observeaddrplan",
-      "community": 119,
+      "community": 59,
       "norm_label": "observeaddrplan"
     },
     {
@@ -2378,7 +2378,7 @@
       "source_location": "L1077",
       "_origin": "ast",
       "id": "internal_cli_observe_go_networkinfo",
-      "community": 119,
+      "community": 59,
       "norm_label": "networkinfo"
     },
     {
@@ -2388,7 +2388,7 @@
       "source_location": "L1083",
       "_origin": "ast",
       "id": "internal_cli_observe_go_runner",
-      "community": 119,
+      "community": 59,
       "norm_label": "runner"
     },
     {
@@ -2398,7 +2398,7 @@
       "source_location": "L1086",
       "_origin": "ast",
       "id": "cli_observeaddroptions",
-      "community": 119,
+      "community": 59,
       "norm_label": "observeaddroptions"
     },
     {
@@ -2418,7 +2418,7 @@
       "source_location": "L1141",
       "_origin": "ast",
       "id": "cli_observeaddrplan_selectmatch",
-      "community": 119,
+      "community": 59,
       "norm_label": ".selectmatch()"
     },
     {
@@ -2428,7 +2428,7 @@
       "source_location": "L1175",
       "_origin": "ast",
       "id": "cli_observeaddrplan_networknames",
-      "community": 119,
+      "community": 59,
       "norm_label": ".networknames()"
     },
     {
@@ -2438,7 +2438,7 @@
       "source_location": "L1186",
       "_origin": "ast",
       "id": "cli_observe_observesharednetwork",
-      "community": 119,
+      "community": 7,
       "norm_label": "observesharednetwork()"
     },
     {
@@ -2448,7 +2448,7 @@
       "source_location": "L1196",
       "_origin": "ast",
       "id": "cli_observe_observenetworkname",
-      "community": 119,
+      "community": 7,
       "norm_label": "observenetworkname()"
     },
     {
@@ -2458,7 +2458,7 @@
       "source_location": "L1204",
       "_origin": "ast",
       "id": "cli_observe_warnobserveloopbackdsn",
-      "community": 119,
+      "community": 7,
       "norm_label": "warnobserveloopbackdsn()"
     },
     {
@@ -2818,7 +2818,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "cli_observe_firewall",
-      "community": 88,
+      "community": 59,
       "norm_label": "observe_firewall.go"
     },
     {
@@ -2828,7 +2828,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "cli_observe_firewall_newobservefirewallcmd",
-      "community": 88,
+      "community": 59,
       "norm_label": "newobservefirewallcmd()"
     },
     {
@@ -2838,7 +2838,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "internal_cli_observe_firewall_go_command",
-      "community": 88,
+      "community": 59,
       "norm_label": "command"
     },
     {
@@ -3078,7 +3078,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "cli_open",
-      "community": 113,
+      "community": 115,
       "norm_label": "open.go"
     },
     {
@@ -3088,7 +3088,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "cli_open_newopencmd",
-      "community": 113,
+      "community": 115,
       "norm_label": "newopencmd()"
     },
     {
@@ -3098,7 +3098,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "internal_cli_open_go_command",
-      "community": 113,
+      "community": 115,
       "norm_label": "command"
     },
     {
@@ -3108,7 +3108,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "cli_open_browsercommand",
-      "community": 113,
+      "community": 115,
       "norm_label": "browsercommand()"
     },
     {
@@ -3118,7 +3118,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "cli_open_test",
-      "community": 113,
+      "community": 115,
       "norm_label": "open_test.go"
     },
     {
@@ -3128,7 +3128,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "cli_open_test_testbrowsercommand",
-      "community": 113,
+      "community": 115,
       "norm_label": "testbrowsercommand()"
     },
     {
@@ -3138,7 +3138,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "internal_cli_open_test_go_t",
-      "community": 113,
+      "community": 115,
       "norm_label": "t"
     },
     {
@@ -3238,7 +3238,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "cli_proxy",
-      "community": 82,
+      "community": 8,
       "norm_label": "proxy.go"
     },
     {
@@ -3248,7 +3248,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "cli_proxy_resolveexternalprojects",
-      "community": 82,
+      "community": 8,
       "norm_label": "resolveexternalprojects()"
     },
     {
@@ -3258,7 +3258,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "internal_cli_proxy_go_config",
-      "community": 82,
+      "community": 8,
       "norm_label": "config"
     },
     {
@@ -3268,7 +3268,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "internal_cli_proxy_go_projectrecord",
-      "community": 82,
+      "community": 8,
       "norm_label": "projectrecord"
     },
     {
@@ -3278,7 +3278,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "internal_cli_proxy_go_externalproject",
-      "community": 82,
+      "community": 8,
       "norm_label": "externalproject"
     },
     {
@@ -3288,7 +3288,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "cli_proxy_newproxycmd",
-      "community": 82,
+      "community": 8,
       "norm_label": "newproxycmd()"
     },
     {
@@ -3298,7 +3298,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "internal_cli_proxy_go_command",
-      "community": 82,
+      "community": 8,
       "norm_label": "command"
     },
     {
@@ -3308,7 +3308,7 @@
       "source_location": "L69",
       "_origin": "ast",
       "id": "cli_proxy_newproxyapplycmd",
-      "community": 82,
+      "community": 8,
       "norm_label": "newproxyapplycmd()"
     },
     {
@@ -3318,7 +3318,7 @@
       "source_location": "L171",
       "_origin": "ast",
       "id": "cli_proxy_syncmanageddomains",
-      "community": 82,
+      "community": 8,
       "norm_label": "syncmanageddomains()"
     },
     {
@@ -3328,7 +3328,7 @@
       "source_location": "L175",
       "_origin": "ast",
       "id": "cli_proxy_collectdomains",
-      "community": 82,
+      "community": 8,
       "norm_label": "collectdomains()"
     },
     {
@@ -3338,7 +3338,7 @@
       "source_location": "L186",
       "_origin": "ast",
       "id": "cli_proxy_newproxybootstrapcmd",
-      "community": 82,
+      "community": 8,
       "norm_label": "newproxybootstrapcmd()"
     },
     {
@@ -3348,7 +3348,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "cli_proxy_test",
-      "community": 82,
+      "community": 8,
       "norm_label": "proxy_test.go"
     },
     {
@@ -3358,7 +3358,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "cli_proxy_test_testsyncmanageddomainsusescollecteddomains",
-      "community": 82,
+      "community": 8,
       "norm_label": "testsyncmanageddomainsusescollecteddomains()"
     },
     {
@@ -3368,7 +3368,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "internal_cli_proxy_test_go_t",
-      "community": 82,
+      "community": 8,
       "norm_label": "t"
     },
     {
@@ -3378,7 +3378,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "cli_proxy_test_testresolveexternalprojectsskipsunresolvableprojects",
-      "community": 82,
+      "community": 8,
       "norm_label": "testresolveexternalprojectsskipsunresolvableprojects()"
     },
     {
@@ -3388,7 +3388,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "cli_proxy_test_testresolveexternalprojectsfailswhenprojectisexplicit",
-      "community": 82,
+      "community": 8,
       "norm_label": "testresolveexternalprojectsfailswhenprojectisexplicit()"
     },
     {
@@ -4598,7 +4598,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "config_config",
-      "community": 2,
+      "community": 33,
       "norm_label": "config"
     },
     {
@@ -4608,7 +4608,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "proxyconfig",
-      "community": 2,
+      "community": 33,
       "norm_label": "proxyconfig"
     },
     {
@@ -4618,7 +4618,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "dnsconfig",
-      "community": 2,
+      "community": 33,
       "norm_label": "dnsconfig"
     },
     {
@@ -4628,7 +4628,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "observabilityconfig",
-      "community": 2,
+      "community": 33,
       "norm_label": "observabilityconfig"
     },
     {
@@ -4638,7 +4638,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "config_proxyconfig",
-      "community": 2,
+      "community": 33,
       "norm_label": "proxyconfig"
     },
     {
@@ -4648,7 +4648,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "config_dnsconfig",
-      "community": 2,
+      "community": 33,
       "norm_label": "dnsconfig"
     },
     {
@@ -4658,7 +4658,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "config_observabilityconfig",
-      "community": 2,
+      "community": 33,
       "norm_label": "observabilityconfig"
     },
     {
@@ -4678,7 +4678,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "config_config_applypathdefaults",
-      "community": 2,
+      "community": 33,
       "norm_label": ".applypathdefaults()"
     },
     {
@@ -4688,7 +4688,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "internal_config_config_go_paths",
-      "community": 2,
+      "community": 33,
       "norm_label": "paths"
     },
     {
@@ -4698,7 +4698,7 @@
       "source_location": "L83",
       "_origin": "ast",
       "id": "config_config_defaultexternalproxydir",
-      "community": 2,
+      "community": 33,
       "norm_label": "defaultexternalproxydir()"
     },
     {
@@ -4708,7 +4708,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "config_store",
-      "community": 2,
+      "community": 33,
       "norm_label": "store"
     },
     {
@@ -4718,7 +4718,7 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "config_config_newstore",
-      "community": 2,
+      "community": 33,
       "norm_label": "newstore()"
     },
     {
@@ -4728,7 +4728,7 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "config_store_load",
-      "community": 2,
+      "community": 33,
       "norm_label": ".load()"
     },
     {
@@ -4738,7 +4738,7 @@
       "source_location": "L119",
       "_origin": "ast",
       "id": "config_store_save",
-      "community": 2,
+      "community": 33,
       "norm_label": ".save()"
     },
     {
@@ -4778,7 +4778,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "config_paths",
-      "community": 2,
+      "community": 33,
       "norm_label": "paths"
     },
     {
@@ -4788,7 +4788,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "config_paths_resolvepaths",
-      "community": 2,
+      "community": 33,
       "norm_label": "resolvepaths()"
     },
     {
@@ -4798,7 +4798,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "config_paths_ensure",
-      "community": 2,
+      "community": 33,
       "norm_label": ".ensure()"
     },
     {
@@ -4808,7 +4808,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "config_paths_envordefault",
-      "community": 2,
+      "community": 33,
       "norm_label": "envordefault()"
     },
     {
@@ -4818,7 +4818,7 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "config_paths_defaultdatarootforos",
-      "community": 2,
+      "community": 33,
       "norm_label": "defaultdatarootforos()"
     },
     {
@@ -4828,7 +4828,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "config_paths_defaultstaterootforos",
-      "community": 2,
+      "community": 33,
       "norm_label": "defaultstaterootforos()"
     },
     {
@@ -4838,7 +4838,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "config_paths_test",
-      "community": 2,
+      "community": 33,
       "norm_label": "paths_test.go"
     },
     {
@@ -4848,7 +4848,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "config_paths_test_testdefaultdatarootforos",
-      "community": 2,
+      "community": 33,
       "norm_label": "testdefaultdatarootforos()"
     },
     {
@@ -4858,7 +4858,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "internal_config_paths_test_go_t",
-      "community": 2,
+      "community": 33,
       "norm_label": "t"
     },
     {
@@ -4868,7 +4868,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "config_paths_test_testdefaultstaterootforos",
-      "community": 2,
+      "community": 33,
       "norm_label": "testdefaultstaterootforos()"
     },
     {
@@ -5508,7 +5508,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "dns_hosts",
-      "community": 92,
+      "community": 8,
       "norm_label": "hosts.go"
     },
     {
@@ -5518,7 +5518,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "dns_hosts_validatedomains",
-      "community": 92,
+      "community": 8,
       "norm_label": "validatedomains()"
     },
     {
@@ -5528,7 +5528,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "dns_hosts_synchosts",
-      "community": 92,
+      "community": 8,
       "norm_label": "synchosts()"
     },
     {
@@ -5538,7 +5538,7 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "dns_hosts_mergemanagedblock",
-      "community": 92,
+      "community": 8,
       "norm_label": "mergemanagedblock()"
     },
     {
@@ -5548,7 +5548,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "dns_hosts_buildmanagedblock",
-      "community": 92,
+      "community": 8,
       "norm_label": "buildmanagedblock()"
     },
     {
@@ -5558,7 +5558,7 @@
       "source_location": "L126",
       "_origin": "ast",
       "id": "dns_hosts_runinteractive",
-      "community": 92,
+      "community": 8,
       "norm_label": "runinteractive()"
     },
     {
@@ -5568,7 +5568,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "dns_hosts_test",
-      "community": 92,
+      "community": 8,
       "norm_label": "hosts_test.go"
     },
     {
@@ -5578,7 +5578,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "dns_hosts_test_testmergemanagedblock",
-      "community": 92,
+      "community": 8,
       "norm_label": "testmergemanagedblock()"
     },
     {
@@ -5588,7 +5588,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "internal_dns_hosts_test_go_t",
-      "community": 92,
+      "community": 8,
       "norm_label": "t"
     },
     {
@@ -5598,7 +5598,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "dns_validate_test",
-      "community": 92,
+      "community": 8,
       "norm_label": "validate_test.go"
     },
     {
@@ -5608,7 +5608,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "dns_validate_test_testvalidatedomainsnormalizesanddedupes",
-      "community": 92,
+      "community": 8,
       "norm_label": "testvalidatedomainsnormalizesanddedupes()"
     },
     {
@@ -5618,7 +5618,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "internal_dns_validate_test_go_t",
-      "community": 92,
+      "community": 8,
       "norm_label": "t"
     },
     {
@@ -5628,7 +5628,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "dns_validate_test_testvalidatedomainsrejectsinjection",
-      "community": 92,
+      "community": 8,
       "norm_label": "testvalidatedomainsrejectsinjection()"
     },
     {
@@ -5638,7 +5638,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "dns_validate_test_testvalidatedomainsacceptsvalid",
-      "community": 92,
+      "community": 8,
       "norm_label": "testvalidatedomainsacceptsvalid()"
     },
     {
@@ -5655,7 +5655,7 @@
       "label": "Status",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L19",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "doctor_status",
       "community": 3,
@@ -5665,7 +5665,7 @@
       "label": "Check",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L27",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "doctor_check",
       "community": 3,
@@ -5675,7 +5675,7 @@
       "label": "Report",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L33",
+      "source_location": "L34",
       "_origin": "ast",
       "id": "doctor_report",
       "community": 3,
@@ -5685,7 +5685,7 @@
       "label": "dockerEngineInfo",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L37",
+      "source_location": "L38",
       "_origin": "ast",
       "id": "doctor_dockerengineinfo",
       "community": 3,
@@ -5695,7 +5695,7 @@
       "label": "dockerNetworkInfo",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L43",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "doctor_dockernetworkinfo",
       "community": 3,
@@ -5705,7 +5705,7 @@
       "label": "Run()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L49",
+      "source_location": "L50",
       "_origin": "ast",
       "id": "doctor_doctor_run",
       "community": 3,
@@ -5715,7 +5715,7 @@
       "label": "Context",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L49",
+      "source_location": "L50",
       "_origin": "ast",
       "id": "internal_doctor_doctor_go_context",
       "community": 3,
@@ -5725,7 +5725,7 @@
       "label": "RunWithConfig()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L53",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "doctor_doctor_runwithconfig",
       "community": 3,
@@ -5735,7 +5735,7 @@
       "label": "Config",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L53",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "internal_doctor_doctor_go_config",
       "community": 3,
@@ -5745,7 +5745,7 @@
       "label": "checkDirectory()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L89",
+      "source_location": "L91",
       "_origin": "ast",
       "id": "doctor_doctor_checkdirectory",
       "community": 3,
@@ -5755,7 +5755,7 @@
       "label": ".HasFailures()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L114",
+      "source_location": "L116",
       "_origin": "ast",
       "id": "doctor_report_hasfailures",
       "community": 3,
@@ -5765,7 +5765,7 @@
       "label": ".FailureCount()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L124",
+      "source_location": "L126",
       "_origin": "ast",
       "id": "doctor_report_failurecount",
       "community": 3,
@@ -5775,7 +5775,7 @@
       "label": ".WarningCount()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L135",
+      "source_location": "L137",
       "_origin": "ast",
       "id": "doctor_report_warningcount",
       "community": 3,
@@ -5785,7 +5785,7 @@
       "label": "checkLocalPaths()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L146",
+      "source_location": "L148",
       "_origin": "ast",
       "id": "doctor_doctor_checklocalpaths",
       "community": 3,
@@ -5795,7 +5795,7 @@
       "label": "checkBinary()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L171",
+      "source_location": "L173",
       "_origin": "ast",
       "id": "doctor_doctor_checkbinary",
       "community": 3,
@@ -5805,7 +5805,7 @@
       "label": "checkOptionalBinary()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L188",
+      "source_location": "L190",
       "_origin": "ast",
       "id": "doctor_doctor_checkoptionalbinary",
       "community": 3,
@@ -5815,7 +5815,7 @@
       "label": "checkFile()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L205",
+      "source_location": "L207",
       "_origin": "ast",
       "id": "doctor_doctor_checkfile",
       "community": 3,
@@ -5825,7 +5825,7 @@
       "label": "checkDockerNetwork()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L230",
+      "source_location": "L232",
       "_origin": "ast",
       "id": "doctor_doctor_checkdockernetwork",
       "community": 3,
@@ -5835,7 +5835,7 @@
       "label": "checkExternalProxyPort()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L288",
+      "source_location": "L290",
       "_origin": "ast",
       "id": "doctor_doctor_checkexternalproxyport",
       "community": 3,
@@ -5845,7 +5845,7 @@
       "label": "checkDockerDaemon()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L332",
+      "source_location": "L334",
       "_origin": "ast",
       "id": "doctor_doctor_checkdockerdaemon",
       "community": 3,
@@ -5855,7 +5855,7 @@
       "label": "checkDockerCompose()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L362",
+      "source_location": "L364",
       "_origin": "ast",
       "id": "doctor_doctor_checkdockercompose",
       "community": 3,
@@ -5865,17 +5865,67 @@
       "label": "checkDockerEngineMode()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L387",
+      "source_location": "L389",
       "_origin": "ast",
       "id": "doctor_doctor_checkdockerenginemode",
       "community": 3,
       "norm_label": "checkdockerenginemode()"
     },
     {
+      "label": "dockerAddressPool",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L438",
+      "_origin": "ast",
+      "id": "doctor_dockeraddresspool",
+      "community": 3,
+      "norm_label": "dockeraddresspool"
+    },
+    {
+      "label": "checkDockerAddressPools()",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L443",
+      "_origin": "ast",
+      "id": "doctor_doctor_checkdockeraddresspools",
+      "community": 3,
+      "norm_label": "checkdockeraddresspools()"
+    },
+    {
+      "label": "evaluateAddressPools()",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L459",
+      "_origin": "ast",
+      "id": "doctor_doctor_evaluateaddresspools",
+      "community": 3,
+      "norm_label": "evaluateaddresspools()"
+    },
+    {
+      "label": "poolCapacity()",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L489",
+      "_origin": "ast",
+      "id": "doctor_doctor_poolcapacity",
+      "community": 3,
+      "norm_label": "poolcapacity()"
+    },
+    {
+      "label": "countLines()",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L508",
+      "_origin": "ast",
+      "id": "doctor_doctor_countlines",
+      "community": 3,
+      "norm_label": "countlines()"
+    },
+    {
       "label": "checkTCPPort()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L430",
+      "source_location": "L517",
       "_origin": "ast",
       "id": "doctor_doctor_checktcpport",
       "community": 3,
@@ -5885,7 +5935,7 @@
       "label": "runCommand()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L460",
+      "source_location": "L547",
       "_origin": "ast",
       "id": "doctor_doctor_runcommand",
       "community": 3,
@@ -5895,7 +5945,7 @@
       "label": "isTCPPortListening()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L482",
+      "source_location": "L569",
       "_origin": "ast",
       "id": "doctor_doctor_istcpportlistening",
       "community": 3,
@@ -5905,7 +5955,7 @@
       "label": "procNetPortListening()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L498",
+      "source_location": "L585",
       "_origin": "ast",
       "id": "doctor_doctor_procnetportlistening",
       "community": 3,
@@ -5915,7 +5965,7 @@
       "label": "scanProcNetTCP()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L513",
+      "source_location": "L600",
       "_origin": "ast",
       "id": "doctor_doctor_scanprocnettcp",
       "community": 3,
@@ -5925,7 +5975,7 @@
       "label": "procNetContainsListeningPort()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L522",
+      "source_location": "L609",
       "_origin": "ast",
       "id": "doctor_doctor_procnetcontainslisteningport",
       "community": 3,
@@ -5935,7 +5985,7 @@
       "label": "lsofPortListening()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L553",
+      "source_location": "L640",
       "_origin": "ast",
       "id": "doctor_doctor_lsofportlistening",
       "community": 3,
@@ -5945,7 +5995,7 @@
       "label": "windowsNetstatPortListening()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L566",
+      "source_location": "L653",
       "_origin": "ast",
       "id": "doctor_doctor_windowsnetstatportlistening",
       "community": 3,
@@ -5955,7 +6005,7 @@
       "label": "windowsNetstatContainsListeningPort()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L579",
+      "source_location": "L666",
       "_origin": "ast",
       "id": "doctor_doctor_windowsnetstatcontainslisteningport",
       "community": 3,
@@ -5965,7 +6015,7 @@
       "label": "runOptionalMatchCommand()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L603",
+      "source_location": "L690",
       "_origin": "ast",
       "id": "doctor_doctor_runoptionalmatchcommand",
       "community": 3,
@@ -5975,7 +6025,7 @@
       "label": "parseDockerEngineInfo()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L630",
+      "source_location": "L717",
       "_origin": "ast",
       "id": "doctor_doctor_parsedockerengineinfo",
       "community": 3,
@@ -5985,7 +6035,7 @@
       "label": "parseDockerNetworkInfo()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L646",
+      "source_location": "L733",
       "_origin": "ast",
       "id": "doctor_doctor_parsedockernetworkinfo",
       "community": 3,
@@ -5995,7 +6045,7 @@
       "label": "checkManagedSuffix()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L664",
+      "source_location": "L751",
       "_origin": "ast",
       "id": "doctor_doctor_checkmanagedsuffix",
       "community": 3,
@@ -6005,7 +6055,7 @@
       "label": "checkManagedSuffixForOS()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L668",
+      "source_location": "L755",
       "_origin": "ast",
       "id": "doctor_doctor_checkmanagedsuffixforos",
       "community": 3,
@@ -6015,7 +6065,7 @@
       "label": "firstNonEmpty()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L693",
+      "source_location": "L780",
       "_origin": "ast",
       "id": "doctor_doctor_firstnonempty",
       "community": 3,
@@ -6025,7 +6075,7 @@
       "label": "firstLine()",
       "file_type": "code",
       "source_file": "internal/doctor/doctor.go",
-      "source_location": "L704",
+      "source_location": "L791",
       "_origin": "ast",
       "id": "doctor_doctor_firstline",
       "community": 3,
@@ -6140,6 +6190,36 @@
       "id": "doctor_doctor_checks_test_requiredocker",
       "community": 3,
       "norm_label": "requiredocker()"
+    },
+    {
+      "label": "TestEvaluateAddressPools()",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L116",
+      "_origin": "ast",
+      "id": "doctor_doctor_checks_test_testevaluateaddresspools",
+      "community": 3,
+      "norm_label": "testevaluateaddresspools()"
+    },
+    {
+      "label": "TestPoolCapacity()",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L143",
+      "_origin": "ast",
+      "id": "doctor_doctor_checks_test_testpoolcapacity",
+      "community": 3,
+      "norm_label": "testpoolcapacity()"
+    },
+    {
+      "label": "TestCheckDockerAddressPoolsReadsDocker()",
+      "file_type": "code",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L150",
+      "_origin": "ast",
+      "id": "doctor_doctor_checks_test_testcheckdockeraddresspoolsreadsdocker",
+      "community": 3,
+      "norm_label": "testcheckdockeraddresspoolsreadsdocker()"
     },
     {
       "label": "doctor_test.go",
@@ -6928,7 +7008,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "observe_event",
-      "community": 95,
+      "community": 100,
       "norm_label": "event"
     },
     {
@@ -6938,7 +7018,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "observe_event_normalizeevent",
-      "community": 95,
+      "community": 100,
       "norm_label": "normalizeevent()"
     },
     {
@@ -6948,7 +7028,7 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "observe_event_extrapayload",
-      "community": 95,
+      "community": 100,
       "norm_label": "extrapayload()"
     },
     {
@@ -6958,7 +7038,7 @@
       "source_location": "L131",
       "_origin": "ast",
       "id": "observe_event_fingerprint",
-      "community": 95,
+      "community": 100,
       "norm_label": "fingerprint()"
     },
     {
@@ -6968,7 +7048,7 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "observe_event_eventtitle",
-      "community": 95,
+      "community": 100,
       "norm_label": "eventtitle()"
     },
     {
@@ -6978,7 +7058,7 @@
       "source_location": "L159",
       "_origin": "ast",
       "id": "observe_event_compactjson",
-      "community": 95,
+      "community": 100,
       "norm_label": "compactjson()"
     },
     {
@@ -6988,7 +7068,7 @@
       "source_location": "L191",
       "_origin": "ast",
       "id": "observe_event_normalizemessage",
-      "community": 95,
+      "community": 100,
       "norm_label": "normalizemessage()"
     },
     {
@@ -6998,7 +7078,7 @@
       "source_location": "L210",
       "_origin": "ast",
       "id": "observe_event_explicitfingerprint",
-      "community": 95,
+      "community": 100,
       "norm_label": "explicitfingerprint()"
     },
     {
@@ -7008,7 +7088,7 @@
       "source_location": "L233",
       "_origin": "ast",
       "id": "observe_event_neweventid",
-      "community": 95,
+      "community": 100,
       "norm_label": "neweventid()"
     },
     {
@@ -7018,7 +7098,7 @@
       "source_location": "L243",
       "_origin": "ast",
       "id": "observe_event_stringvalue",
-      "community": 95,
+      "community": 100,
       "norm_label": "stringvalue()"
     },
     {
@@ -7028,7 +7108,7 @@
       "source_location": "L257",
       "_origin": "ast",
       "id": "observe_event_timestampvalue",
-      "community": 95,
+      "community": 100,
       "norm_label": "timestampvalue()"
     },
     {
@@ -7038,7 +7118,7 @@
       "source_location": "L270",
       "_origin": "ast",
       "id": "observe_event_logentrymessage",
-      "community": 95,
+      "community": 100,
       "norm_label": "logentrymessage()"
     },
     {
@@ -7048,7 +7128,7 @@
       "source_location": "L284",
       "_origin": "ast",
       "id": "observe_event_exceptiondetails",
-      "community": 95,
+      "community": 100,
       "norm_label": "exceptiondetails()"
     },
     {
@@ -7058,7 +7138,7 @@
       "source_location": "L307",
       "_origin": "ast",
       "id": "observe_event_stackculprit",
-      "community": 95,
+      "community": 100,
       "norm_label": "stackculprit()"
     },
     {
@@ -7068,7 +7148,7 @@
       "source_location": "L341",
       "_origin": "ast",
       "id": "observe_event_tagvalue",
-      "community": 95,
+      "community": 100,
       "norm_label": "tagvalue()"
     },
     {
@@ -7078,7 +7158,7 @@
       "source_location": "L365",
       "_origin": "ast",
       "id": "observe_event_mapstring",
-      "community": 95,
+      "community": 100,
       "norm_label": "mapstring()"
     },
     {
@@ -7088,7 +7168,7 @@
       "source_location": "L379",
       "_origin": "ast",
       "id": "observe_event_firstnonempty",
-      "community": 95,
+      "community": 100,
       "norm_label": "firstnonempty()"
     },
     {
@@ -7098,7 +7178,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "observe_event_test",
-      "community": 95,
+      "community": 100,
       "norm_label": "event_test.go"
     },
     {
@@ -7108,7 +7188,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "observe_event_test_testextrapayload",
-      "community": 95,
+      "community": 100,
       "norm_label": "testextrapayload()"
     },
     {
@@ -7118,7 +7198,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "internal_observe_event_test_go_t",
-      "community": 95,
+      "community": 100,
       "norm_label": "t"
     },
     {
@@ -7128,7 +7208,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "observe_event_test_testextrapayloadovernormalizedevent",
-      "community": 95,
+      "community": 100,
       "norm_label": "testextrapayloadovernormalizedevent()"
     },
     {
@@ -7938,7 +8018,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "observe_listen_test",
-      "community": 6,
+      "community": 86,
       "norm_label": "listen_test.go"
     },
     {
@@ -7948,7 +8028,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "observe_listen_test_newtestserver",
-      "community": 6,
+      "community": 86,
       "norm_label": "newtestserver()"
     },
     {
@@ -7958,7 +8038,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "internal_observe_listen_test_go_t",
-      "community": 6,
+      "community": 86,
       "norm_label": "t"
     },
     {
@@ -7968,7 +8048,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "internal_observe_listen_test_go_server",
-      "community": 6,
+      "community": 86,
       "norm_label": "server"
     },
     {
@@ -7978,7 +8058,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "observe_listen_test_freeloopbackport",
-      "community": 6,
+      "community": 86,
       "norm_label": "freeloopbackport()"
     },
     {
@@ -7988,7 +8068,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "observe_listen_test_waitforhealth",
-      "community": 6,
+      "community": 86,
       "norm_label": "waitforhealth()"
     },
     {
@@ -7998,7 +8078,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "observe_listen_test_testlistenandserveonserveseveryaddress",
-      "community": 6,
+      "community": 86,
       "norm_label": "testlistenandserveonserveseveryaddress()"
     },
     {
@@ -8008,7 +8088,7 @@
       "source_location": "L94",
       "_origin": "ast",
       "id": "observe_listen_test_testlistenandserveontoleratesanunavailableextraaddress",
-      "community": 6,
+      "community": 86,
       "norm_label": "testlistenandserveontoleratesanunavailableextraaddress()"
     },
     {
@@ -8018,7 +8098,7 @@
       "source_location": "L120",
       "_origin": "ast",
       "id": "observe_listen_test_testlistenandserveonfailswhentheprimaryaddressistaken",
-      "community": 6,
+      "community": 86,
       "norm_label": "testlistenandserveonfailswhentheprimaryaddressistaken()"
     },
     {
@@ -8818,7 +8898,7 @@
       "source_location": "L264",
       "_origin": "ast",
       "id": "observe_network_isloopbackaddr",
-      "community": 119,
+      "community": 7,
       "norm_label": "isloopbackaddr()"
     },
     {
@@ -9908,7 +9988,7 @@
       "source_location": "L367",
       "_origin": "ast",
       "id": "observe_server_eventpayloadfromenvelope",
-      "community": 6,
+      "community": 100,
       "norm_label": "eventpayloadfromenvelope()"
     },
     {
@@ -10618,7 +10698,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "observe_store_test",
-      "community": 95,
+      "community": 100,
       "norm_label": "store_test.go"
     },
     {
@@ -10628,7 +10708,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "observe_store_test_teststoreeventgroupsissues",
-      "community": 95,
+      "community": 100,
       "norm_label": "teststoreeventgroupsissues()"
     },
     {
@@ -10638,7 +10718,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "internal_observe_store_test_go_t",
-      "community": 95,
+      "community": 100,
       "norm_label": "t"
     },
     {
@@ -10648,7 +10728,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "observe_store_test_teststorecontainersrecordsstatusandrestartevents",
-      "community": 95,
+      "community": 100,
       "norm_label": "teststorecontainersrecordsstatusandrestartevents()"
     },
     {
@@ -10658,7 +10738,7 @@
       "source_location": "L120",
       "_origin": "ast",
       "id": "observe_store_test_teststorecreatesalertdeliveries",
-      "community": 95,
+      "community": 100,
       "norm_label": "teststorecreatesalertdeliveries()"
     },
     {
@@ -10668,7 +10748,7 @@
       "source_location": "L206",
       "_origin": "ast",
       "id": "observe_store_test_testlisteventsandtimelinereturnrawpayload",
-      "community": 95,
+      "community": 100,
       "norm_label": "testlisteventsandtimelinereturnrawpayload()"
     },
     {
@@ -11618,7 +11698,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "proxy_external_managedsitestart",
-      "community": 107,
+      "community": 103,
       "norm_label": "managedsitestart()"
     },
     {
@@ -11628,7 +11708,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "proxy_external_managedsiteend",
-      "community": 107,
+      "community": 103,
       "norm_label": "managedsiteend()"
     },
     {
@@ -11698,7 +11778,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "proxy_external_usesdockerexternal",
-      "community": 82,
+      "community": 8,
       "norm_label": "usesdockerexternal()"
     },
     {
@@ -11728,7 +11808,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "proxy_external_defaulttldfordriver",
-      "community": 108,
+      "community": 103,
       "norm_label": "defaulttldfordriver()"
     },
     {
@@ -11868,7 +11948,7 @@
       "source_location": "L357",
       "_origin": "ast",
       "id": "proxy_external_renderexternalsite",
-      "community": 107,
+      "community": 103,
       "norm_label": "renderexternalsite()"
     },
     {
@@ -11878,7 +11958,7 @@
       "source_location": "L389",
       "_origin": "ast",
       "id": "proxy_external_stripmanageddomains",
-      "community": 107,
+      "community": 103,
       "norm_label": "stripmanageddomains()"
     },
     {
@@ -11888,7 +11968,7 @@
       "source_location": "L394",
       "_origin": "ast",
       "id": "proxy_external_stripmarkeddomains",
-      "community": 107,
+      "community": 103,
       "norm_label": "stripmarkeddomains()"
     },
     {
@@ -11898,7 +11978,7 @@
       "source_location": "L423",
       "_origin": "ast",
       "id": "proxy_external_stripbracedomains",
-      "community": 107,
+      "community": 103,
       "norm_label": "stripbracedomains()"
     },
     {
@@ -11968,7 +12048,7 @@
       "source_location": "L568",
       "_origin": "ast",
       "id": "proxy_external_urlfordomain",
-      "community": 113,
+      "community": 103,
       "norm_label": "urlfordomain()"
     },
     {
@@ -11978,7 +12058,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "proxy_external_markers_test",
-      "community": 107,
+      "community": 103,
       "norm_label": "external_markers_test.go"
     },
     {
@@ -11988,7 +12068,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "proxy_external_markers_test_testrenderexternalsitewrapswithmarkers",
-      "community": 107,
+      "community": 103,
       "norm_label": "testrenderexternalsitewrapswithmarkers()"
     },
     {
@@ -11998,7 +12078,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "internal_proxy_external_markers_test_go_t",
-      "community": 107,
+      "community": 103,
       "norm_label": "t"
     },
     {
@@ -12008,7 +12088,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "proxy_external_markers_test_teststripmanageddomainsremovesmarkedblockkeepingothers",
-      "community": 107,
+      "community": 103,
       "norm_label": "teststripmanageddomainsremovesmarkedblockkeepingothers()"
     },
     {
@@ -12018,7 +12098,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "proxy_external_markers_test_teststripmanageddomainsmigrateslegacyunmarkedblock",
-      "community": 107,
+      "community": 103,
       "norm_label": "teststripmanageddomainsmigrateslegacyunmarkedblock()"
     },
     {
@@ -12118,7 +12198,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "proxy_shared",
-      "community": 108,
+      "community": 103,
       "norm_label": "shared.go"
     },
     {
@@ -12128,7 +12208,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "proxy_sharedservicesite",
-      "community": 108,
+      "community": 103,
       "norm_label": "sharedservicesite"
     },
     {
@@ -12138,7 +12218,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "proxy_shared_sharedservicedomain",
-      "community": 108,
+      "community": 103,
       "norm_label": "sharedservicedomain()"
     },
     {
@@ -12148,7 +12228,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "internal_proxy_shared_go_config",
-      "community": 108,
+      "community": 103,
       "norm_label": "config"
     },
     {
@@ -12158,7 +12238,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "proxy_shared_publishsharedservice",
-      "community": 108,
+      "community": 103,
       "norm_label": "publishsharedservice()"
     },
     {
@@ -12168,7 +12248,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "internal_proxy_shared_go_context",
-      "community": 108,
+      "community": 103,
       "norm_label": "context"
     },
     {
@@ -12178,7 +12258,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "proxy_shared_test",
-      "community": 108,
+      "community": 103,
       "norm_label": "shared_test.go"
     },
     {
@@ -12188,7 +12268,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "proxy_shared_test_testsharedservicedomainfollowstheprojecttld",
-      "community": 108,
+      "community": 103,
       "norm_label": "testsharedservicedomainfollowstheprojecttld()"
     },
     {
@@ -12198,7 +12278,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "internal_proxy_shared_test_go_t",
-      "community": 108,
+      "community": 103,
       "norm_label": "t"
     },
     {
@@ -12208,7 +12288,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "proxy_shared_test_testsharedservicedomainnormalizesthename",
-      "community": 108,
+      "community": 103,
       "norm_label": "testsharedservicedomainnormalizesthename()"
     },
     {
@@ -12218,7 +12298,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "proxy_shared_test_testpublishsharedservicerejectsincompletesites",
-      "community": 108,
+      "community": 103,
       "norm_label": "testpublishsharedservicerejectsincompletesites()"
     },
     {
@@ -12228,7 +12308,7 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "proxy_shared_test_testsharedservicesiterenderswithmarkers",
-      "community": 108,
+      "community": 103,
       "norm_label": "testsharedservicesiterenderswithmarkers()"
     },
     {
@@ -12238,7 +12318,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "proxy_shared_test_testpublishingaservicekeepstheprojectroutes",
-      "community": 108,
+      "community": 103,
       "norm_label": "testpublishingaservicekeepstheprojectroutes()"
     },
     {
@@ -13078,7 +13158,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_config",
-      "community": 33,
+      "community": 2,
       "norm_label": "config.go"
     },
     {
@@ -13088,7 +13168,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "services_managedfile",
-      "community": 33,
+      "community": 2,
       "norm_label": "managedfile"
     },
     {
@@ -13098,7 +13178,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "services_serviceoptions",
-      "community": 33,
+      "community": 2,
       "norm_label": "serviceoptions"
     },
     {
@@ -13108,7 +13188,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "services_config_jupyterfiles",
-      "community": 33,
+      "community": 2,
       "norm_label": "jupyterfiles()"
     },
     {
@@ -13118,7 +13198,7 @@
       "source_location": "L109",
       "_origin": "ast",
       "id": "services_config_generatetoken",
-      "community": 33,
+      "community": 2,
       "norm_label": "generatetoken()"
     },
     {
@@ -13128,7 +13208,7 @@
       "source_location": "L121",
       "_origin": "ast",
       "id": "services_config_defaultworkspace",
-      "community": 86,
+      "community": 2,
       "norm_label": "defaultworkspace()"
     },
     {
@@ -13138,7 +13218,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "services_config_grafanafiles",
-      "community": 33,
+      "community": 2,
       "norm_label": "grafanafiles()"
     },
     {
@@ -13148,7 +13228,7 @@
       "source_location": "L171",
       "_origin": "ast",
       "id": "services_config_prometheusfiles",
-      "community": 33,
+      "community": 2,
       "norm_label": "prometheusfiles()"
     },
     {
@@ -13158,7 +13238,7 @@
       "source_location": "L191",
       "_origin": "ast",
       "id": "services_filestate",
-      "community": 33,
+      "community": 2,
       "norm_label": "filestate"
     },
     {
@@ -13168,7 +13248,7 @@
       "source_location": "L205",
       "_origin": "ast",
       "id": "services_fileresult",
-      "community": 33,
+      "community": 2,
       "norm_label": "fileresult"
     },
     {
@@ -13178,7 +13258,7 @@
       "source_location": "L218",
       "_origin": "ast",
       "id": "services_config_servicefiles",
-      "community": 96,
+      "community": 2,
       "norm_label": "servicefiles()"
     },
     {
@@ -13188,7 +13268,7 @@
       "source_location": "L236",
       "_origin": "ast",
       "id": "services_config_needscollector",
-      "community": 33,
+      "community": 2,
       "norm_label": "needscollector()"
     },
     {
@@ -13198,7 +13278,7 @@
       "source_location": "L244",
       "_origin": "ast",
       "id": "internal_services_config_go_services_manager",
-      "community": 33,
+      "community": 2,
       "norm_label": "manager"
     },
     {
@@ -13208,7 +13288,7 @@
       "source_location": "L244",
       "_origin": "ast",
       "id": "services_manager_ensureservicefiles",
-      "community": 33,
+      "community": 2,
       "norm_label": ".ensureservicefiles()"
     },
     {
@@ -13218,7 +13298,7 @@
       "source_location": "L244",
       "_origin": "ast",
       "id": "startoptions",
-      "community": 33,
+      "community": 2,
       "norm_label": "startoptions"
     },
     {
@@ -13228,7 +13308,7 @@
       "source_location": "L271",
       "_origin": "ast",
       "id": "services_manager_ensurefile",
-      "community": 33,
+      "community": 2,
       "norm_label": ".ensurefile()"
     },
     {
@@ -13248,7 +13328,7 @@
       "source_location": "L357",
       "_origin": "ast",
       "id": "services_config_slackconfigured",
-      "community": 33,
+      "community": 2,
       "norm_label": "slackconfigured()"
     },
     {
@@ -13398,7 +13478,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_grafana_test",
-      "community": 96,
+      "community": 2,
       "norm_label": "grafana_test.go"
     },
     {
@@ -13408,7 +13488,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanaprovisionsdatasourceanddashboard",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanaprovisionsdatasourceanddashboard()"
     },
     {
@@ -13418,7 +13498,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "internal_services_grafana_test_go_t",
-      "community": 96,
+      "community": 2,
       "norm_label": "t"
     },
     {
@@ -13428,7 +13508,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanadatasourceusesthenetworkalias",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanadatasourceusesthenetworkalias()"
     },
     {
@@ -13438,7 +13518,7 @@
       "source_location": "L73",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanadashboardqueriestheobservemetrics",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanadashboardqueriestheobservemetrics()"
     },
     {
@@ -13448,7 +13528,7 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanadependsonprometheus",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanadependsonprometheus()"
     },
     {
@@ -13458,7 +13538,7 @@
       "source_location": "L158",
       "_origin": "ast",
       "id": "services_grafana_test_teststartgrafanawritesitsprovisioning",
-      "community": 96,
+      "community": 2,
       "norm_label": "teststartgrafanawritesitsprovisioning()"
     },
     {
@@ -13468,7 +13548,7 @@
       "source_location": "L184",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanadoesnotaskforcredentials",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanadoesnotaskforcredentials()"
     },
     {
@@ -13478,7 +13558,7 @@
       "source_location": "L199",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanaispartofthecatalog",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanaispartofthecatalog()"
     },
     {
@@ -13488,7 +13568,7 @@
       "source_location": "L215",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanaomitstheslackcontactpointwithoutawebhook",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanaomitstheslackcontactpointwithoutawebhook()"
     },
     {
@@ -13498,7 +13578,7 @@
       "source_location": "L236",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanawritestheslackcontactpointwithawebhook",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanawritestheslackcontactpointwithawebhook()"
     },
     {
@@ -13508,7 +13588,7 @@
       "source_location": "L269",
       "_origin": "ast",
       "id": "services_grafana_test_testslackconfiguredreadstheenvfile",
-      "community": 96,
+      "community": 2,
       "norm_label": "testslackconfiguredreadstheenvfile()"
     },
     {
@@ -13518,7 +13598,7 @@
       "source_location": "L304",
       "_origin": "ast",
       "id": "services_grafana_test_testgrafanaalertrulesquerytherealmetrics",
-      "community": 96,
+      "community": 2,
       "norm_label": "testgrafanaalertrulesquerytherealmetrics()"
     },
     {
@@ -13528,7 +13608,7 @@
       "source_location": "L356",
       "_origin": "ast",
       "id": "services_grafana_test_testcollectordownruletreatsnodataashealthy",
-      "community": 96,
+      "community": 2,
       "norm_label": "testcollectordownruletreatsnodataashealthy()"
     },
     {
@@ -13538,7 +13618,7 @@
       "source_location": "L382",
       "_origin": "ast",
       "id": "services_grafana_test_testcomposemountsalertingandpassesthewebhook",
-      "community": 96,
+      "community": 2,
       "norm_label": "testcomposemountsalertingandpassesthewebhook()"
     },
     {
@@ -13548,7 +13628,7 @@
       "source_location": "L398",
       "_origin": "ast",
       "id": "services_grafana_test_haspath",
-      "community": 96,
+      "community": 2,
       "norm_label": "haspath()"
     },
     {
@@ -13558,7 +13638,7 @@
       "source_location": "L398",
       "_origin": "ast",
       "id": "managedfile",
-      "community": 96,
+      "community": 2,
       "norm_label": "managedfile"
     },
     {
@@ -13568,7 +13648,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_jupyter_test",
-      "community": 86,
+      "community": 2,
       "norm_label": "jupyter_test.go"
     },
     {
@@ -13578,7 +13658,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "services_jupyter_test_testjupyterenvcarriesworkspaceandtoken",
-      "community": 86,
+      "community": 2,
       "norm_label": "testjupyterenvcarriesworkspaceandtoken()"
     },
     {
@@ -13588,7 +13668,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "internal_services_jupyter_test_go_t",
-      "community": 86,
+      "community": 2,
       "norm_label": "t"
     },
     {
@@ -13598,7 +13678,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "services_jupyter_test_testjupyterrequiresaworkspace",
-      "community": 86,
+      "community": 2,
       "norm_label": "testjupyterrequiresaworkspace()"
     },
     {
@@ -13608,7 +13688,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "services_jupyter_test_testjupyteralwayscarriesarandomtoken",
-      "community": 86,
+      "community": 2,
       "norm_label": "testjupyteralwayscarriesarandomtoken()"
     },
     {
@@ -13628,7 +13708,7 @@
       "source_location": "L117",
       "_origin": "ast",
       "id": "services_jupyter_test_testjupyteraccessurlcarriesthetoken",
-      "community": 86,
+      "community": 2,
       "norm_label": "testjupyteraccessurlcarriesthetoken()"
     },
     {
@@ -13638,7 +13718,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "services_jupyter_test_testenvvalueskipscomments",
-      "community": 86,
+      "community": 2,
       "norm_label": "testenvvalueskipscomments()"
     },
     {
@@ -13648,7 +13728,7 @@
       "source_location": "L161",
       "_origin": "ast",
       "id": "services_jupyter_test_testdefaultworkspaceprefersthedeveloptree",
-      "community": 86,
+      "community": 2,
       "norm_label": "testdefaultworkspaceprefersthedeveloptree()"
     },
     {
@@ -13658,7 +13738,7 @@
       "source_location": "L178",
       "_origin": "ast",
       "id": "services_jupyter_test_testjupyterispublishedonloopbackonly",
-      "community": 86,
+      "community": 2,
       "norm_label": "testjupyterispublishedonloopbackonly()"
     },
     {
@@ -13668,7 +13748,7 @@
       "source_location": "L185",
       "_origin": "ast",
       "id": "services_jupyter_test_testjupyterispartofthecatalog",
-      "community": 86,
+      "community": 2,
       "norm_label": "testjupyterispartofthecatalog()"
     },
     {
@@ -13678,7 +13758,7 @@
       "source_location": "L204",
       "_origin": "ast",
       "id": "services_jupyter_test_testonlywebservicesgetadomain",
-      "community": 86,
+      "community": 2,
       "norm_label": "testonlywebservicesgetadomain()"
     },
     {
@@ -13688,7 +13768,7 @@
       "source_location": "L224",
       "_origin": "ast",
       "id": "services_jupyter_test_testwebportistheinternalone",
-      "community": 86,
+      "community": 2,
       "norm_label": "testwebportistheinternalone()"
     },
     {
@@ -13698,7 +13778,7 @@
       "source_location": "L233",
       "_origin": "ast",
       "id": "services_jupyter_test_itoa",
-      "community": 4,
+      "community": 0,
       "norm_label": "itoa()"
     },
     {
@@ -13708,7 +13788,7 @@
       "source_location": "L247",
       "_origin": "ast",
       "id": "services_jupyter_test_testcontainernamematchesthecompose",
-      "community": 86,
+      "community": 2,
       "norm_label": "testcontainernamematchesthecompose()"
     },
     {
@@ -13768,7 +13848,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "services_manager_supportedservices",
-      "community": 86,
+      "community": 2,
       "norm_label": "supportedservices()"
     },
     {
@@ -13828,7 +13908,7 @@
       "source_location": "L122",
       "_origin": "ast",
       "id": "services_manager_webport",
-      "community": 86,
+      "community": 2,
       "norm_label": "webport()"
     },
     {
@@ -13838,7 +13918,7 @@
       "source_location": "L130",
       "_origin": "ast",
       "id": "services_manager_containername",
-      "community": 86,
+      "community": 2,
       "norm_label": "containername()"
     },
     {
@@ -13868,7 +13948,7 @@
       "source_location": "L186",
       "_origin": "ast",
       "id": "services_manager_needsworkspace",
-      "community": 86,
+      "community": 2,
       "norm_label": "needsworkspace()"
     },
     {
@@ -13958,7 +14038,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_manager_runner_test",
-      "community": 10,
+      "community": 82,
       "norm_label": "manager_runner_test.go"
     },
     {
@@ -13968,7 +14048,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "services_fakerunner",
-      "community": 10,
+      "community": 82,
       "norm_label": "fakerunner"
     },
     {
@@ -13978,7 +14058,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "services_fakerunner_run",
-      "community": 10,
+      "community": 82,
       "norm_label": ".run()"
     },
     {
@@ -13988,7 +14068,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "internal_services_manager_runner_test_go_context",
-      "community": 10,
+      "community": 82,
       "norm_label": "context"
     },
     {
@@ -13998,7 +14078,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "services_manager_runner_test_newtestmanager",
-      "community": 10,
+      "community": 82,
       "norm_label": "newtestmanager()"
     },
     {
@@ -14008,7 +14088,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "internal_services_manager_runner_test_go_t",
-      "community": 10,
+      "community": 82,
       "norm_label": "t"
     },
     {
@@ -14018,7 +14098,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "internal_services_manager_runner_test_go_manager",
-      "community": 10,
+      "community": 82,
       "norm_label": "manager"
     },
     {
@@ -14028,7 +14108,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "services_manager_runner_test_teststartensuresnetworkandcomposesup",
-      "community": 10,
+      "community": 82,
       "norm_label": "teststartensuresnetworkandcomposesup()"
     },
     {
@@ -14038,7 +14118,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "services_manager_runner_test_teststartcreatesnetworkwheninspectfails",
-      "community": 10,
+      "community": 82,
       "norm_label": "teststartcreatesnetworkwheninspectfails()"
     },
     {
@@ -14048,7 +14128,7 @@
       "source_location": "L83",
       "_origin": "ast",
       "id": "services_manager_runner_test_teststartrejectsunsupportedservicewithoutdocker",
-      "community": 10,
+      "community": 82,
       "norm_label": "teststartrejectsunsupportedservicewithoutdocker()"
     },
     {
@@ -14058,7 +14138,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "services_manager_runner_test_teststopcomposesstop",
-      "community": 10,
+      "community": 82,
       "norm_label": "teststopcomposesstop()"
     },
     {
@@ -14068,7 +14148,7 @@
       "source_location": "L110",
       "_origin": "ast",
       "id": "services_manager_runner_test_teststatusallservices",
-      "community": 10,
+      "community": 82,
       "norm_label": "teststatusallservices()"
     },
     {
@@ -14078,7 +14158,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "services_manager_test",
-      "community": 104,
+      "community": 97,
       "norm_label": "manager_test.go"
     },
     {
@@ -14088,7 +14168,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "services_manager_test_testbootstrapwritessharedservicescompose",
-      "community": 104,
+      "community": 97,
       "norm_label": "testbootstrapwritessharedservicescompose()"
     },
     {
@@ -14098,7 +14178,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "internal_services_manager_test_go_t",
-      "community": 104,
+      "community": 97,
       "norm_label": "t"
     },
     {
@@ -14108,7 +14188,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "services_manager_test_testvalidateservicerejectsunknownservice",
-      "community": 104,
+      "community": 97,
       "norm_label": "testvalidateservicerejectsunknownservice()"
     },
     {
@@ -17522,7 +17602,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "guides_logging_and_logs",
-      "community": 54,
+      "community": 61,
       "norm_label": "logging-and-logs.md"
     },
     {
@@ -17932,7 +18012,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "guides_vikunja",
-      "community": 61,
+      "community": 60,
       "norm_label": "vikunja.md"
     },
     {
@@ -34772,6 +34852,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "internal/doctor/doctor.go",
+      "source_location": "L438",
+      "weight": 1.0,
+      "source": "doctor_doctor",
+      "target": "doctor_dockeraddresspool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
       "source_location": "L37",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -34807,6 +34897,16 @@
       "confidence_score": 1.0,
       "source": "doctor_doctor",
       "target": "doctor_doctor_checkdirectory"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L443",
+      "weight": 1.0,
+      "source": "doctor_doctor",
+      "target": "doctor_doctor_checkdockeraddresspools",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -34922,6 +35022,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "internal/doctor/doctor.go",
+      "source_location": "L508",
+      "weight": 1.0,
+      "source": "doctor_doctor",
+      "target": "doctor_doctor_countlines",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L459",
+      "weight": 1.0,
+      "source": "doctor_doctor",
+      "target": "doctor_doctor_evaluateaddresspools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
       "source_location": "L699",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -34977,6 +35097,16 @@
       "confidence_score": 1.0,
       "source": "doctor_doctor",
       "target": "doctor_doctor_parsedockernetworkinfo"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L489",
+      "weight": 1.0,
+      "source": "doctor_doctor",
+      "target": "doctor_doctor_poolcapacity",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -35125,6 +35255,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "internal/doctor/doctor.go",
+      "source_location": "L443",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "doctor_doctor_checkdockeraddresspools",
+      "target": "doctor_check",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
       "source_location": "L362",
       "weight": 1.0,
       "context": "return_type",
@@ -35246,6 +35387,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "internal/doctor/doctor.go",
+      "source_location": "L459",
+      "weight": 1.0,
+      "context": "return_type",
+      "source": "doctor_doctor_evaluateaddresspools",
+      "target": "doctor_check",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
       "source_location": "L34",
       "weight": 1.0,
       "context": "field",
@@ -35348,6 +35500,17 @@
       "confidence_score": 1.0,
       "source": "doctor_doctor_run",
       "target": "internal_doctor_doctor_go_context"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L443",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "source": "doctor_doctor_checkdockeraddresspools",
+      "target": "internal_doctor_doctor_go_context",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
@@ -35502,6 +35665,17 @@
       "confidence_score": 1.0,
       "source": "doctor_doctor_runwithconfig",
       "target": "doctor_doctor_checkdirectory"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "doctor_doctor_runwithconfig",
+      "target": "doctor_doctor_checkdockeraddresspools",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -35801,6 +35975,83 @@
       "target": "doctor_doctor_checkdockerenginemode"
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L489",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "source": "doctor_doctor_poolcapacity",
+      "target": "doctor_dockeraddresspool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L456",
+      "weight": 1.0,
+      "source": "doctor_doctor_checkdockeraddresspools",
+      "target": "doctor_doctor_countlines",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L456",
+      "weight": 1.0,
+      "source": "doctor_doctor_checkdockeraddresspools",
+      "target": "doctor_doctor_evaluateaddresspools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "doctor_doctor_checks_test_testcheckdockeraddresspoolsreadsdocker",
+      "target": "doctor_doctor_checkdockeraddresspools"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "doctor_doctor_checks_test_testevaluateaddresspools",
+      "target": "doctor_doctor_evaluateaddresspools"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor.go",
+      "source_location": "L472",
+      "weight": 1.0,
+      "source": "doctor_doctor_evaluateaddresspools",
+      "target": "doctor_doctor_poolcapacity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "doctor_doctor_checks_test_testpoolcapacity",
+      "target": "doctor_doctor_poolcapacity"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -36076,6 +36327,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L150",
+      "weight": 1.0,
+      "source": "doctor_doctor_checks_test",
+      "target": "doctor_doctor_checks_test_testcheckdockeraddresspoolsreadsdocker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor_checks_test.go",
       "source_location": "L99",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -36123,6 +36384,26 @@
       "target": "doctor_doctor_checks_test_testcheckexternalproxyportrequirescontainername"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L116",
+      "weight": 1.0,
+      "source": "doctor_doctor_checks_test",
+      "target": "doctor_doctor_checks_test_testevaluateaddresspools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "doctor_doctor_checks_test",
+      "target": "doctor_doctor_checks_test_testpoolcapacity",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "internal/doctor/doctor_checks_test.go",
@@ -36143,6 +36424,17 @@
       "confidence_score": 1.0,
       "source": "doctor_doctor_checks_test_swapruncmd",
       "target": "internal_doctor_doctor_checks_test_go_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "doctor_doctor_checks_test_testcheckdockeraddresspoolsreadsdocker",
+      "target": "doctor_doctor_checks_test_swapruncmd",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -36203,6 +36495,17 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L150",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "source": "doctor_doctor_checks_test_testcheckdockeraddresspoolsreadsdocker",
+      "target": "internal_doctor_doctor_checks_test_go_t",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor_checks_test.go",
       "source_location": "L99",
       "weight": 1.0,
       "context": "parameter_type",
@@ -36253,6 +36556,28 @@
       "confidence_score": 1.0,
       "source": "doctor_doctor_checks_test_testcheckexternalproxyportrequirescontainername",
       "target": "internal_doctor_doctor_checks_test_go_t"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L116",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "source": "doctor_doctor_checks_test_testevaluateaddresspools",
+      "target": "internal_doctor_doctor_checks_test_go_t",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "internal/doctor/doctor_checks_test.go",
+      "source_location": "L143",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "source": "doctor_doctor_checks_test_testpoolcapacity",
+      "target": "internal_doctor_doctor_checks_test_go_t",
+      "confidence_score": 1.0
     },
     {
       "relation": "references",
@@ -53826,9 +54151,9 @@
       "source_file": "internal/services/config.go",
       "source_location": "L357",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_config",
-      "target": "services_config_slackconfigured",
-      "confidence_score": 1.0
+      "target": "services_config_slackconfigured"
     },
     {
       "relation": "contains",
@@ -54227,9 +54552,9 @@
       "source_file": "internal/services/config.go",
       "source_location": "L250",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_manager_ensureservicefiles",
-      "target": "services_config_slackconfigured",
-      "confidence_score": 1.0
+      "target": "services_config_slackconfigured"
     },
     {
       "relation": "calls",
@@ -54853,9 +55178,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L398",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test",
-      "target": "services_grafana_test_haspath",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_haspath"
     },
     {
       "relation": "contains",
@@ -54863,9 +55188,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L356",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test",
-      "target": "services_grafana_test_testcollectordownruletreatsnodataashealthy",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_testcollectordownruletreatsnodataashealthy"
     },
     {
       "relation": "contains",
@@ -54873,9 +55198,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L382",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test",
-      "target": "services_grafana_test_testcomposemountsalertingandpassesthewebhook",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_testcomposemountsalertingandpassesthewebhook"
     },
     {
       "relation": "contains",
@@ -54883,9 +55208,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L304",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test",
-      "target": "services_grafana_test_testgrafanaalertrulesquerytherealmetrics",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_testgrafanaalertrulesquerytherealmetrics"
     },
     {
       "relation": "contains",
@@ -54943,9 +55268,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L215",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test",
-      "target": "services_grafana_test_testgrafanaomitstheslackcontactpointwithoutawebhook",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_testgrafanaomitstheslackcontactpointwithoutawebhook"
     },
     {
       "relation": "contains",
@@ -54963,9 +55288,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L236",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test",
-      "target": "services_grafana_test_testgrafanawritestheslackcontactpointwithawebhook",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_testgrafanawritestheslackcontactpointwithawebhook"
     },
     {
       "relation": "contains",
@@ -54973,9 +55298,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L269",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test",
-      "target": "services_grafana_test_testslackconfiguredreadstheenvfile",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_testslackconfiguredreadstheenvfile"
     },
     {
       "relation": "contains",
@@ -55005,9 +55330,9 @@
       "source_location": "L356",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "services_grafana_test_testcollectordownruletreatsnodataashealthy",
-      "target": "internal_services_grafana_test_go_t",
-      "confidence_score": 1.0
+      "target": "internal_services_grafana_test_go_t"
     },
     {
       "relation": "references",
@@ -55016,9 +55341,9 @@
       "source_location": "L382",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "services_grafana_test_testcomposemountsalertingandpassesthewebhook",
-      "target": "internal_services_grafana_test_go_t",
-      "confidence_score": 1.0
+      "target": "internal_services_grafana_test_go_t"
     },
     {
       "relation": "references",
@@ -55027,9 +55352,9 @@
       "source_location": "L304",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "services_grafana_test_testgrafanaalertrulesquerytherealmetrics",
-      "target": "internal_services_grafana_test_go_t",
-      "confidence_score": 1.0
+      "target": "internal_services_grafana_test_go_t"
     },
     {
       "relation": "references",
@@ -55093,9 +55418,9 @@
       "source_location": "L215",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "services_grafana_test_testgrafanaomitstheslackcontactpointwithoutawebhook",
-      "target": "internal_services_grafana_test_go_t",
-      "confidence_score": 1.0
+      "target": "internal_services_grafana_test_go_t"
     },
     {
       "relation": "references",
@@ -55104,9 +55429,9 @@
       "source_location": "L236",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "services_grafana_test_testgrafanawritestheslackcontactpointwithawebhook",
-      "target": "internal_services_grafana_test_go_t",
-      "confidence_score": 1.0
+      "target": "internal_services_grafana_test_go_t"
     },
     {
       "relation": "references",
@@ -55115,9 +55440,9 @@
       "source_location": "L269",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "services_grafana_test_testslackconfiguredreadstheenvfile",
-      "target": "internal_services_grafana_test_go_t",
-      "confidence_score": 1.0
+      "target": "internal_services_grafana_test_go_t"
     },
     {
       "relation": "references",
@@ -55170,9 +55495,9 @@
       "source_file": "internal/services/grafana_test.go",
       "source_location": "L229",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "services_grafana_test_testgrafanaomitstheslackcontactpointwithoutawebhook",
-      "target": "services_grafana_test_haspath",
-      "confidence_score": 1.0
+      "target": "services_grafana_test_haspath"
     },
     {
       "relation": "references",
@@ -55181,9 +55506,9 @@
       "source_location": "L398",
       "weight": 1.0,
       "context": "parameter_type",
+      "confidence_score": 1.0,
       "source": "services_grafana_test_haspath",
-      "target": "managedfile",
-      "confidence_score": 1.0
+      "target": "managedfile"
     },
     {
       "relation": "contains",
@@ -59315,9 +59640,9 @@
       "source_file": "docs/USAGE.md",
       "source_location": "L624",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "docs_usage_grafana",
-      "target": "docs_usage_alertas_en_slack",
-      "confidence_score": 1.0
+      "target": "docs_usage_alertas_en_slack"
     },
     {
       "relation": "contains",
@@ -63025,5 +63350,5 @@
       "source_file": "docs/IMPROVEMENTS.md"
     }
   ],
-  "built_at_commit": "9dbdc891ed1cb87bafd3b24716d94535e1ed7438"
+  "built_at_commit": "5d505badeb4d2f2f978b3f4defecbc47d1520b75"
 }
